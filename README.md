@@ -74,7 +74,7 @@
 
 - [Course summary](./9_slides_summary_futuredevelopment/FinalReview.html)
 - [Final instructions](./10_slides_Pitchvideo_review/Final2234.md)
-- [Evaluation Participation](https://blueapp-bc.uconn.edu/svmlg.aspx?pid=4257fd7a-478f-4141-852c-b3b9598d63c0&uid=ef150e9d6429c77f5bbac1064ddca00e&tk=SVM&regl=en-US&haslang=true)
+- [Final Evaluation Participation](https://bpir.uconn.edu/home/institutional-research/set/)
 
 
 ## Simulation Access
